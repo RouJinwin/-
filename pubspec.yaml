@@ -1,0 +1,47 @@
+name: diypc
+description: "装机助手 - 台式主机DIY搭配工具"
+publish_to: 'none'
+version: 1.3.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.0
+  path: ^1.8.0
+  provider: ^6.1.0
+  file_picker: ^8.0.0
+  enough_convert: ^1.6.0
+  shared_preferences: ^2.2.0
+  share_plus: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#131314"
+  adaptive_icon_foreground: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - 图标库/cpu.png
+    - 图标库/主板.png
+    - 图标库/内存.png
+    - 图标库/散热.png
+    - 图标库/显卡.png
+    - 图标库/显示器.png
+    - 图标库/机箱.png
+    - 图标库/电源.png
+    - 图标库/硬盘.png
+    - 图标库/配件.png
+    - 图标库/风扇.png
